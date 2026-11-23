@@ -1,0 +1,48 @@
+{
+  "format_version": 1,
+  "game": {
+    "name": "Harvest Moon - Back to Nature",
+    "id": "SLES-02781",
+    "boot_exe": "SLES_027.81"
+  },
+  "marketing": {
+    "description": "",
+    "publisher": "",
+    "year": "",
+    "region": "Europe",
+    "players": 1
+  },
+  "rom_identity": {
+    "cue_name": "Harvest Moon - Back to Nature (Europe) (En,De) (Rev 1).cue",
+    "bin_name": "Harvest Moon - Back to Nature (Europe) (En,De) (Rev 1).bin",
+    "track_counts": [
+      1
+    ],
+    "require_cue": true,
+    "data_track": {
+      "size": 270468240,
+      "md5": "4fbaea4200717c193a7934cfd8a73f68",
+      "sha1": "aa214c601ce52df0623a2843f4ad559fe068d286",
+      "crc32": "1f5a3a82"
+    },
+    "disc_fp": "8fb31873862499ad3cbe24805007170a5450fc082bf7412c0a2d3f0a05f4ec47"
+  },
+  "exe": {
+    "load_address": "0x80010000",
+    "entry_pc": "0x80011278",
+    "text_size": "0x00053000",
+    "stack_base": "0x801FFFF0"
+  },
+  "seeds": {
+    "count": 678,
+    "source": "boot_exe_jal"
+  },
+  "warnings": [
+    "cue has only 1 TRACK — Track-01-only dumps fail multi-track netplay/catalog gates; prefer a full Redump cue."
+  ],
+  "notes": [
+    "entry_pc/load_address/text_size/stack_base taken from PS-X EXE header.",
+    "seeds are first-pass boot-EXE JAL targets (+ entry); expect to grow as overlays / runtime paths are discovered.",
+    "required_disc_fp is psxrecomp-toc-v1 (matches runtime DiscIdentity)."
+  ]
+}
